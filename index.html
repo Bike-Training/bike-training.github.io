@@ -27,6 +27,7 @@ li:before{content:attr(data-i);position:absolute;left:0;top:7px}
 .muestras{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin:4px 0 20px}
 .muestras img{height:300px;border-radius:10px;border:1px solid #232D3A;scroll-snap-align:start}
 .nota{font-size:13.5px;color:#8E9AAB;margin-top:12px;text-align:center}
+.cupon{background:rgba(255,197,61,.12);border:2px dashed #FFC53D;border-radius:14px;padding:14px 16px;margin:0 0 16px;font-size:15.5px;line-height:1.4}.cupon>b:first-child{display:block;color:#FFC53D;font-size:19px;margin-bottom:4px}.cupon span{background:#FFC53D;color:#0A0E13;font-weight:900;padding:2px 8px;border-radius:6px;letter-spacing:1px}
 .faq b{display:block;color:#F4F1EA;font-size:15.5px;margin-top:14px}
 .faq p{font-size:14.5px;margin:4px 0 0}
 </style></head><body><main>
@@ -62,6 +63,7 @@ li:before{content:attr(data-i);position:absolute;left:0;top:7px}
 <img src="guia-muestra-bidones.jpg" alt="Página de bidones caseros">
 </div>
 
+<div class="cupon" id="cupon"><b>−25 % de lanzamiento</b>Usa el código <span>BIKE25</span> al pagar: se queda en <b>14,25 €</b>. Hasta el 21 de diciembre.</div>
 <div class="precio"><b>19 €</b><small>PDF · pago único · IVA incluido</small></div>
 <a class="b" id="comprar-guia" href="https://payhip.com/b/nkPpi">Comprar la guía completa →</a>
 <div class="nota">Pago seguro con tarjeta o PayPal. Te llega al momento al correo.</div>
@@ -73,4 +75,6 @@ li:before{content:attr(data-i);position:absolute;left:0;top:7px}
 </div>
 
 <a class="i" href="https://www.instagram.com/bike_training_/">Volver a Instagram →</a>
-</main></body></html>
+</main>
+<script>if(new Date()>new Date("2026-12-21T23:59:00+01:00"))document.getElementById("cupon").remove();</script>
+</body></html>
