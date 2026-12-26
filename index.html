@@ -23,6 +23,8 @@ main{max-width:480px;margin:0 auto}
 .cta{display:flex;gap:12px;align-items:center;text-decoration:none;border-radius:16px;padding:16px;font-weight:800;color:var(--f);transition:transform .15s}
 .cta:active{transform:scale(.97)}
 .cta span{font-size:28px}.cta b{display:block;font-size:19px;line-height:1.15}.cta small{display:block;font-size:13px;font-weight:700;opacity:.8;margin-top:3px}
+.dos{display:flex;gap:10px;margin-top:10px}.dos a{flex:1;text-decoration:none;border-radius:14px;padding:12px 10px;font-weight:900;font-size:15px;line-height:1.15;color:var(--f);text-align:center}.dos a small{display:block;font-size:12px;font-weight:800;opacity:.8;margin-top:3px}.dos .pr{background:var(--a)}.dos .pl{background:var(--n)}
+.proto{background:linear-gradient(160deg,rgba(255,197,61,.16),rgba(255,197,61,.04));border:2px solid var(--a);border-radius:20px;padding:18px;margin:10px 0 6px}.proto .precio{font-size:46px;font-weight:900;margin:2px 0 8px}.cta.ama{background:var(--a);box-shadow:0 10px 30px rgba(255,197,61,.3)}
 .cta.gratis{background:var(--l);box-shadow:0 10px 34px rgba(198,255,61,.35);animation:late 2.4s ease-in-out infinite}
 @keyframes late{0%,100%{box-shadow:0 10px 34px rgba(198,255,61,.3)}50%{box-shadow:0 10px 44px rgba(198,255,61,.65)}}
 .cta.pago{background:var(--n);box-shadow:0 10px 30px rgba(255,90,31,.35)}
@@ -81,7 +83,7 @@ a.ig{display:block;text-align:center;color:var(--t);margin:28px 0 10px;font-weig
 .barra.on{transform:none}
 .barra .in{max-width:480px;margin:0 auto;display:flex;gap:10px}
 .barra a{flex:1;text-align:center;text-decoration:none;font-weight:900;font-size:15px;border-radius:12px;padding:13px 6px;color:var(--f)}
-.barra a.g{background:var(--l)}.barra a.p{background:var(--n)}
+.barra a.g{background:var(--l)}.barra a.a{background:var(--a)}.barra a.p{background:var(--n)}
 .ap{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}.ap.v{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.cta.gratis{animation:none}.ap{opacity:1;transform:none;transition:none}.res.on{animation:none}}
 </style></head><body><main>
@@ -93,6 +95,7 @@ a.ig{display:block;text-align:center;color:var(--t);margin:28px 0 10px;font-weig
     <h1>¿Te sueltan en el <span>tercer cambio</span> de ritmo?</h1>
     <p>No es falta de fondo. Es que nadie te ha entrenado ese momento. Empieza hoy con las 3 sesiones más guardadas, gratis.</p>
     <a class="cta gratis" href="3-sesiones.pdf" id="descarga"><span>🎁</span><div><b>Descargar las 3 sesiones GRATIS</b><small>PDF al momento · sin registrarte</small></div></a>
+    <div class="dos"><a class="pr" href="https://payhip.com/b/xhrHQ">🔄 Protocolo 21 días<small>3 semanas · 7 €</small></a><a class="pl" href="#oferta">📅 Plan 8 semanas<small id="pl-precio">122 páginas · 19 €</small></a></div>
   </div>
 </section>
 
@@ -125,6 +128,20 @@ a.ig{display:block;text-align:center;color:var(--t);margin:28px 0 10px;font-weig
   </div>
   <p class="ap" style="margin-top:6px">Y detrás, <b style="color:var(--t)">las sesiones de los reels</b>: la del tercer cambio de ritmo, la de las rotondas… y cada semana una más.</p>
   <a class="cta gratis ap" href="3-sesiones.pdf"><span>📥</span><div><b>Quiero las 3 sesiones</b><small>Por pulso o sensaciones · carretera y MTB</small></div></a>
+
+  <h2 class="ap" id="protocolo">¿Quieres ir a por ello <span>ya</span>?</h2>
+  <div class="proto ap">
+    <span class="k">PROTOCOLO · 21 DÍAS · 3 DÍAS POR SEMANA</span>
+    <p style="margin:12px 0 10px;color:var(--t);font-size:17px;font-weight:700">Las 6 sesiones que mejor han funcionado, ordenadas en 3 semanas para que no te suelten.</p>
+    <ul style="margin:0 0 12px">
+      <li data-i="🔄"><b>Semana 1 · Aprende a arrancar</b>: rotondas, grupeta 5 × 4' y el rodaje del finde</li>
+      <li data-i="⚡"><b>Semana 2 · Aguanta el tercero</b>: 30/15 y el tercer cambio de ritmo</li>
+      <li data-i="⛰️"><b>Semana 3 · Sube con ellos</b>: arrancadas y over-unders 3 × 9'</li>
+      <li data-i="📍"><b>Test el día 1 y el día 21</b> en tu subida de siempre, y casillas para marcar</li>
+    </ul>
+    <div class="precio">7 €</div>
+    <a class="cta ama" href="https://payhip.com/b/xhrHQ"><span>🔄</span><div><b>Quiero el protocolo de 21 días</b><small>PDF · te llega al momento al correo</small></div></a>
+  </div>
 
   <h2 class="ap" id="plan">Y si quieres saber qué toca <span>cada día</span>…</h2>
   <span class="k ap">PLAN DE 8 SEMANAS · 3 O 4 DÍAS</span>
@@ -176,7 +193,7 @@ a.ig{display:block;text-align:center;color:var(--t);margin:28px 0 10px;font-weig
 </div>
 </main>
 
-<div class="barra" id="barra"><div class="in"><a class="g" href="3-sesiones.pdf">🎁 3 sesiones gratis</a><a class="p" href="#oferta" id="barra-p">Plan 8 semanas</a></div></div>
+<div class="barra" id="barra"><div class="in"><a class="g" href="3-sesiones.pdf">🎁 Gratis</a><a class="a" href="https://payhip.com/b/xhrHQ">🔄 21 días · 7 €</a><a class="p" href="#oferta" id="barra-p">📅 Plan 8 sem.</a></div></div>
 
 <script>
 (function(){
@@ -195,7 +212,7 @@ a.ig{display:block;text-align:center;color:var(--t);margin:28px 0 10px;font-weig
     document.getElementById("oferta-tit").textContent="−25 % DE NAVIDAD · HASTA EL 6 DE ENERO";
     document.getElementById("precio").textContent="14,25 €";document.getElementById("tachado").hidden=false;
     var c=document.getElementById("cod");c.innerHTML="Usa el código <span>GRUPETA</span> al pagar.";c.hidden=false;
-    document.getElementById("barra-p").textContent="Plan −25 % · GRUPETA";
+    document.getElementById("barra-p").textContent="📅 Plan −25 %";document.getElementById("pl-precio").textContent="−25 % con GRUPETA · 14,25 €";
     var rl=document.getElementById("reloj");rl.hidden=false;
     var pon=function(){var t=Math.max(0,fin-new Date()),d=Math.floor(t/864e5),h=Math.floor(t/36e5)%24,m=Math.floor(t/6e4)%60,s=Math.floor(t/1e3)%60;document.getElementById("d").textContent=d;document.getElementById("h").textContent=h;document.getElementById("m").textContent=m;document.getElementById("s").textContent=s;};
     pon();setInterval(pon,1000);
